@@ -1,5 +1,7 @@
 # Agenda API
 
+[![CI](https://github.com/ExpeditoZ/agenda-api/actions/workflows/ci.yml/badge.svg)](https://github.com/ExpeditoZ/agenda-api/actions/workflows/ci.yml)
+
 API REST de agendamentos para pequenos negócios (salão, barbearia, clínica).
 Clientes consultam horários livres e marcam atendimentos; administradores cadastram
 serviços, profissionais e o horário de funcionamento.
